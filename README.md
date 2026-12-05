@@ -11,7 +11,7 @@ Ordered by how close they are to release.
 
 |               |                                                              |
 | ------------- | ------------------------------------------------------------ |
-| **Bygone**    | Thirty photos a day, oldest first, keep or delete. No skipping, no bulk select. [bygone.fluxandform.io](https://bygone.fluxandform.io) |
+| **Bygone**    | Thirty photos a day, oldest first, keep or delete. No skipping, no bulk select. [fluxandform.io/bygone](https://fluxandform.io/bygone/) |
 | **Nightfall** | A narrator and moderator for Werewolf, so nobody has to sit out to run the game. [fluxandform.io/nightfall](https://fluxandform.io/nightfall/) |
 | **VibeDeck**  | Real-time party queue — the host runs Apple Music, the room votes. [vibedeck.live](https://vibedeck.live/) |
 | **Inkling**   | Local-first notes in plain markdown, with on-device voice capture |
